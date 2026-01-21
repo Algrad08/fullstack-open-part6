@@ -1,0 +1,1 @@
+parte 6 del curso fullstack open
